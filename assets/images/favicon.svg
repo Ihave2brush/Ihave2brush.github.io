@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="cyber-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#080c14" />
+    </linearGradient>
+  </defs>
+  <!-- Background Rounded Shield -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg-grad)" stroke="url(#cyber-grad)" stroke-width="2.5" />
+  
+  <!-- Subtle Circuit Accent Corner Lines -->
+  <path d="M12 20 L20 20 L24 16" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+  <path d="M52 44 L44 44 L40 48" fill="none" stroke="#6366f1" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Monogram KH in Bold Tech Typography -->
+  <text x="32" y="42" 
+        font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'JetBrains Mono', 'Segoe UI', Roboto, sans-serif" 
+        font-size="28" 
+        font-weight="900" 
+        letter-spacing="-1.5"
+        fill="url(#cyber-grad)" 
+        text-anchor="middle">KH</text>
+</svg>
