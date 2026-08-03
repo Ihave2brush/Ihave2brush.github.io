@@ -1,34 +1,66 @@
-# Kimi Hsu (許宸碩) - Engineering Portfolio
+# Kimi Hsu (許宸碩) | Engineering Portfolio
 
-A clean, modern, engineer-focused portfolio website optimized for technical recruiters, engineering managers, and GitHub Pages (`https://ihave2brush.github.io/`).
+<div align="center">
 
----
+[![Live Portfolio](https://img.shields.io/badge/Live%20Website-ihave2brush.github.io-38bdf8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ihave2brush.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kimi%20Hsu-0077b5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kimi-hsu)
+[![Email](https://img.shields.io/badge/Contact-Email%20Me-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kimihsu.ntur@gmail.com)
 
-## 📐 網站排版架構 (Layout Structure)
+<br>
 
-1. **滿版 Hero 簡介**：全螢幕沉浸式個人技術定位、GPA、隊長領導經歷與聯絡方式（含一鍵複製 Email）。
-2. **第一排（Flagship Showcase 旗艦專案）**：
-   - **NTU Racing (Formula SAE Autonomous)**：大尺寸旗艦展示卡片，內建 HTML5 自動循環播放影片（`assets/videos/ntu-racing-demo.mp4`）與實車自駕感知數據。
-3. **第二排（3-Column Core Engineering Cards）**：
-   - **PMSM Motor Dynamics & Dyno RCA**：純技術與頻譜分析卡片（無須圖片，零破圖風險）。
-   - **AeroRider Autonomous Sail-Rover**：嵌入式韌體與 100 分實車驗證（含 YouTube 成果直達按鈕）。
-   - **OENN Surgical Robot Control**：生物神經網路與自適應模糊控制卡片。
+**Autonomous Systems & Mechatronics Engineer | M.S. at National Taiwan University (NTU)**  
+*Bridging Deep Learning Perception, Nonlinear Controls, and Embedded Firmware for Next-Generation Mobility & Robotics.*
 
----
-
-## 🎬 媒體檔案放置指南
-
-您只需要將 NTU Racing 的展示影片放入下列路徑：
-
-- **影片路徑**：`assets/videos/ntu-racing-demo.mp4`
-- **備用封面圖（可選）**：`assets/images/ntu-racing-perception.jpg`
-
-> 💡 **提示**：若影片尚未放入，卡片會自動呈現科技藍圖風格的佔位畫面，完全不影響版面美觀！
+</div>
 
 ---
 
-## 🚀 部署至 GitHub Pages
+## ⚡ Overview
 
-1. 將本資料夾（包含 `index.html`、`assets/`）push 至 GitHub 的 `ihave2brush.github.io` repository。
-2. 前往 GitHub Repo **Settings > Pages**，確認 Source 為 `main` 分支的 `/ (root)`。
-3. 您的網站將在 `https://ihave2brush.github.io/` 正式上線！
+This repository hosts the source code for my personal engineering portfolio deployed at **[ihave2brush.github.io](https://ihave2brush.github.io/)**.
+
+It highlights key engineering projects spanning **FSAE Formula Autonomous Racing**, **High-Speed PMSM Dynamometer Root Cause Analysis (RCA)**, **ESP32 Firmware Co-Design**, and **Bio-Inspired Robotics Control**.
+
+---
+
+## 🏎️ Featured Engineering Highlights
+
+- **🏁 NTU Racing: IMU-Assisted Vision & BEV EKF SLAM Pipeline**  
+  *Team Captain & Perception Lead (Formula SAE Autonomous)*  
+  - Decoupled camera pitch variations ($67^\circ$ down-tilt) using 60Hz Gyroflow IMU telemetry, reducing velocity variance from `STD 6.18 m/s → 2.03 m/s`.
+  - Implemented Homography Bird's-Eye-View (BEV) and EKF SLAM with Delaunay triangulation for real-time track boundary mapping.
+
+- **⚡ PMSM Dynamic Modeling & Dyno Root Cause Analysis (RCA)**  
+  *System Dynamics & Motor Controls (20,000 RPM Fischer Dyno)*  
+  - Derived Euler-Lagrange MIMO impedance matrix; isolated high-speed damping ratio drop ($\zeta = 1.0 \rightarrow 0.0382$) causing 1,333 Hz resonance.
+  - Performed Park transform and FFT spectral analysis to diagnose $d$-axis drift, preventing 18A overcurrent trips.
+
+- **⛵ AeroRider: Autonomous Sail-Rover & Firmware Co-Design**  
+  *Embedded Firmware & Sensor Fusion (ESP32 / PlatformIO)*  
+  - Engineered modular C++ Finite State Machine (FSM) with a 1.2s sliding-window turbulence filter on hot-wire anemometers.
+  - Compensated steering asymmetry with software Ackermann bias, achieving the sole **100/100 perfect score** in competition.
+
+- **🦾 Bio-Inspired OENN & OEANFIS Surgical Catheter Robot Control**  
+  *Nonlinear Controls & Neural Networks (MATLAB / Simulink)*  
+  - Developed Orthogonal Endocrine Neural Network (OENN) using Chebyshev polynomials to suppress nonlinear hysteresis.
+  - Integrated 1st-order Sugeno fuzzy inference (OEANFIS) for real-time adaptive PID gain self-tuning.
+
+---
+
+## 🛠️ Tech Stack & Tooling
+
+```
+Languages & FW  : C/C++, Python, MATLAB/Simulink, FreeRTOS
+Perception & AI : OpenCV, YOLO (ONNX/TensorRT), Homography BEV, EKF SLAM, OENN
+Hardware & Dyno : ESP32, STM32, CAN Bus, ADS1115, Fischer 20k RPM Dynamometer
+Web Portfolio   : HTML5, Modern CSS, Tailwind CSS, SVG Graphics
+```
+
+---
+
+<div align="center">
+
+© 2026 Kimi Hsu (許宸碩). All Rights Reserved.  
+Hosted on GitHub Pages • [Visit Portfolio Website](https://ihave2brush.github.io/)
+
+</div>
